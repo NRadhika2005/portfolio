@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radhika | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">Radhika<span>.</span></a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#internships">Internships</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h3>Hello, I'm</h3>
+
+        <h1>Nallaballe Radhika</h1>
+
+        <h2>I'm a <span id="typing"></span></h2>
+
+        <p>
+            A Computer Science Engineering student passionate
+            about Python, Data Analytics, AI and Web Development.
+            I love learning new technologies and creating
+            innovative projects.
+        </p>
+
+        <div class="buttons">
+            <a href="#contact" class="btn">Hire Me</a>
+
+            <a href="resume.pdf" download class="btn outline">
+                Download Resume
+            </a>
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/NRadhika2005"
+               target="_blank">GitHub</a>
+
+            <a href="YOUR_LINKEDIN_URL"
+               target="_blank">LinkedIn</a>
+        </div>
+
+    </div>
+
+    <div class="home-image">
+        <img src="images/profile.jpeg"
+             alt="Radhika Profile Photo"
+             class="profile-img">
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <div class="about-box">
+        <p>
+            I am Nallaballe Radhika, a B.Tech Computer Science
+            and Engineering student. I am interested in Data
+            Analytics, Artificial Intelligence and Software
+            Development.
+
+            I have experience working on academic projects and
+            internships. I enjoy solving problems, exploring
+            new technologies and developing practical solutions.
+
+            My career goal is to become a skilled IT professional
+            and contribute to innovative technology projects.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+        <div class="skill-card">Python</div>
+        <div class="skill-card">SQL</div>
+        <div class="skill-card">HTML5</div>
+        <div class="skill-card">CSS3</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Pandas</div>
+        <div class="skill-card">NumPy</div>
+        <div class="skill-card">Power BI</div>
+        <div class="skill-card">Matplotlib</div>
+        <div class="skill-card">Git & GitHub</div>
+        <div class="skill-card">MySQL</div>
+        <div class="skill-card">Data Analysis</div>
+    </div>
+</section>
+
+<!-- INTERNSHIPS -->
+<section id="internships">
+    <h2 class="heading">My <span>Internships</span></h2>
+
+    <div class="experience-container">
+        <div class="experience-card">
+            <h3>AI & Software Development Intern</h3>
+            <h4>Smart Bridge | July 2026 – Present</h4>
+            <p>
+                Working on AI and software development projects
+                using Python and related technologies.
+                Practicing debugging, testing and software
+                development techniques.
+            </p>
+        </div>
+
+        <div class="experience-card">
+            <h3>Full Stack Web Development Intern</h3>
+            <h4>Main Crafts | June 2026 – July 2026</h4>
+            <p>
+                Worked on responsive web applications using
+                HTML, CSS, JavaScript and Node.js.
+                Practiced frontend and backend development.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>AI Medical Chatbot with RAG</h3>
+            <p>
+                An AI-based healthcare question-answering
+                application using medical documents and
+                retrieval augmented generation.
+            </p>
+            <span>Python | LangChain | FAISS | FastAPI</span>
+        </div>
+
+        <div class="project-card">
+            <h3>Smoking Health Risk Analysis</h3>
+            <p>
+                An interactive Power BI dashboard
+                analyzing smoking patterns and
+                health-related information.
+            </p>
+            <span>Power BI | Data Analytics</span>
+        </div>
+
+        <div class="project-card">
+            <h3>Food Ordering Behaviour Analysis</h3>
+            <p>
+                An analysis of food ordering behaviour
+                and consumer trends through interactive
+                dashboards and visualizations.
+            </p>
+            <span>Tableau | Python | Flask</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="education-card">
+        <h3>B.Tech - Computer Science and Engineering</h3>
+        <h4>K.L.M. College of Engineering for Women</h4>
+        <p>Y.S.R. Kadapa, Andhra Pradesh</p>
+        <p>2023 – 2027</p>
+        <p>CGPA: 8.1</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <p class="contact-description">
+        Have an opportunity or project in mind?
+        Feel free to contact me!
+    </p>
+
+    <form id="contactForm">
+        <input type="text" id="name"
+               placeholder="Your Name" required>
+
+        <input type="email" id="email"
+               placeholder="Your Email" required>
+
+        <input type="text" id="subject"
+               placeholder="Subject" required>
+
+        <textarea id="message"
+                  placeholder="Your Message"
+                  rows="6" required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+        <p id="formStatus"></p>
+    </form>
+
+    <p class="email-info">
+        Email: radhikanallaballe9@gmail.com
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Nallaballe Radhika | All Rights Reserved</p>
+    <a href="#home">Back to Top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
